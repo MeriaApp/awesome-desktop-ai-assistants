@@ -2,23 +2,29 @@
 
 Thanks for helping keep this list useful. This is a community-curated catalog of desktop AI assistants, and additions, corrections, and removals are all welcome.
 
-Please read these guidelines before opening a pull request. PRs that follow the format are usually merged quickly.
+Please read these guidelines before opening a pull request.
 
 ## Submission format
 
 Each entry must follow this exact format:
 
 ```
-- [Product Name](https://producturl.com) - One-sentence description of what it does. *Platforms.*
+- **[Product Name](https://example.org)** 🍎 🪟 — Summarizes meeting notes.
 ```
 
 Rules:
 
 - The product name links to the product's official website, not a marketing landing page or affiliate link.
 - The description is one sentence, factual, and under 120 characters.
-- Platforms are italicized at the end and listed as plain text, e.g. *macOS, Windows, Linux.* or *web, iOS, Android.*
+- Use badges from the README legend before the em dash. Include a platform badge.
 - Entries are added in alphabetical order within their category, unless the category has its own ordering rule documented at the top.
-- Do not add badges, emoji, pricing, or screenshots — those belong on the product's own site.
+- Omit other badges, promotional emoji, pricing and screenshots.
+
+## Local checks
+
+With Python 3.10+, run `python3 catalog.py --check` and `python3 -m unittest` at the repository root. CI checks the main catalog between the first category and the use-case index. It flags malformed bullets, missing platforms and duplicate names within a category. Keep both boundary headings in sync with catalog.py.
+
+Reviewers still check the official URL, platform evidence, release date, disclosure, alphabetical placement and neutral language manually. Include supporting links in your PR.
 
 ## Neutrality
 
@@ -57,7 +63,7 @@ Dead links are removed on sight. If you notice a 404 or a domain that's been par
 
 A product qualifies for the list if:
 
-- It is publicly available (not in private beta or waitlist-only)
+- It has a public v1 release
 - It has a website with documentation and a way to install or sign up
 - It is actively maintained — last release or update within the past 12 months
 - It is meaningfully AI-powered, not just AI-branded
