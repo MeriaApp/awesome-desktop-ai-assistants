@@ -22,7 +22,7 @@ Rules:
 
 ## Local checks
 
-With Python 3.10+, run `python3 catalog.py --check` and `python3 -m unittest` at the repository root. CI checks the main catalog between the first category and the use-case index. It flags malformed bullets, missing platforms and duplicate names within a category. Keep both boundary headings in sync with catalog.py.
+With Python 3.10+, run `python3 catalog.py --check` and `python3 -m unittest` at the repository root. The validator checks the main catalog between the first category and the use-case index. It flags malformed bullets, missing platforms and duplicate names within a category. Keep both boundary headings in sync with catalog.py.
 
 Reviewers still check the official URL, platform evidence, release date, disclosure, alphabetical placement and neutral language manually. Include supporting links in your PR.
 
@@ -69,3 +69,5 @@ A product qualifies for the list if:
 - It is meaningfully AI-powered, not just AI-branded
 
 Discontinued products are removed.
+
+Run both commands locally before merging. The Catalog workflow is also available on demand from the Actions tab. To review a proposed README without executing contributor code, use the checker from your trusted checkout with `python3 catalog.py --check --file path/to/proposed/README.md`.
