@@ -31,7 +31,7 @@ A neutral 1–2 sentence description. Avoid marketing language.
 ## Inclusion criteria
 
 - [ ] Public v1 has shipped (not a landing page)
-- [ ] Active development in the last 6 months
+- [ ] Active development in the last 12 months
 - [ ] Working homepage with screenshots and install instructions
 - [ ] Not already on the list under a different name
 - [ ] Not primarily a Chrome extension
@@ -47,7 +47,7 @@ A neutral 1–2 sentence description. Avoid marketing language.
 Paste your proposed Markdown entry here, matching the format used in the README:
 
 ```markdown
-- **[Product Name](https://homepage)** ![mac](...) ![win](...) — Description.
+- **[Product Name](https://homepage)** 🍎 🪟 — Description.
 ```
 
 ## Anything else?

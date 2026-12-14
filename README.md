@@ -10,6 +10,18 @@ Scope: native desktop apps and installable web apps on macOS, Windows, and Linux
 
 **Legend:** 🍎 macOS · 🪟 Windows · 🐧 Linux · 🌐 Web · 📱 Mobile · 🔓 Open source · 🇪🇺 EU-hosted
 
+## Search offline
+
+Clone this repository and run these commands from its root with Python 3.10 or later. No packages or network access are needed after checkout.
+
+```sh
+python3 catalog.py "notes" --tag linux
+python3 catalog.py --tag open-source --tag linux --json > tools.json
+python3 catalog.py --check
+```
+
+Search matches text in names, categories and descriptions. Repeat `--tag` to require every selected badge. Run `python3 catalog.py --help` for tag names. JSON contains one record per category listing, so a tool can appear more than once. Badges reflect the catalog snapshot. Verify current availability and licensing with the vendor.
+
 ## Contents
 
 - [Floating bar / hotkey assistants](#floating-bar--hotkey-assistants)
@@ -30,6 +42,7 @@ Scope: native desktop apps and installable web apps on macOS, Windows, and Linux
 - [Tools by use case](#tools-by-use-case)
 - [Tools by license](#tools-by-license)
 - [Tools by platform](#tools-by-platform)
+- [How to use this list](#how-to-use-this-list)
 - [Inclusion criteria](#inclusion-criteria)
 - [Notable absences](#notable-absences)
 - [Contributing](#contributing)
