@@ -1,0 +1,1606 @@
+[
+  {
+    "name": "Witsy",
+    "category": "Floating bar / hotkey assistants",
+    "url": "https://witsyai.com",
+    "description": "Cross-platform desktop AI assistant with BYOK support for multiple model providers and a floating prompt anchor.",
+    "tags": [
+      "open-source",
+      "macos",
+      "windows",
+      "linux"
+    ]
+  },
+  {
+    "name": "Alfred",
+    "category": "Floating bar / hotkey assistants",
+    "url": "https://www.alfredapp.com",
+    "description": "Long-running macOS launcher with a workflow ecosystem and third-party AI extensions that turn it into a hotkey-driven assistant.",
+    "tags": [
+      "macos"
+    ]
+  },
+  {
+    "name": "AnyBox",
+    "category": "Floating bar / hotkey assistants",
+    "url": "https://anybox.app",
+    "description": "Clipboard and bookmark manager with AI summarization and tagging accessible via a global hotkey.",
+    "tags": [
+      "macos"
+    ]
+  },
+  {
+    "name": "AtAt",
+    "category": "Floating bar / hotkey assistants",
+    "url": "https://atatapp.com/",
+    "description": "Sends selected text, screenshots and Finder files to AI agents via the `@@` shortcut.",
+    "tags": [
+      "macos"
+    ]
+  },
+  {
+    "name": "BoltAI",
+    "category": "Floating bar / hotkey assistants",
+    "url": "https://boltai.com",
+    "description": "Native Mac client with a floating \"AI Inline\" mode that lets you summon any BYOK model into any text field.",
+    "tags": [
+      "macos"
+    ]
+  },
+  {
+    "name": "Cluely",
+    "category": "Floating bar / hotkey assistants",
+    "url": "https://cluely.com",
+    "description": "Transparent always-on-top overlay that watches the screen and offers real-time suggestions during meetings and interviews.",
+    "tags": [
+      "macos",
+      "windows"
+    ]
+  },
+  {
+    "name": "Crade",
+    "category": "Floating bar / hotkey assistants",
+    "url": "https://crade.ai",
+    "description": "Floating-bar AI assistant focused on file-grounded answers and quick context capture.",
+    "tags": [
+      "macos"
+    ]
+  },
+  {
+    "name": "Dottie",
+    "category": "Floating bar / hotkey assistants",
+    "url": "https://dottie.ai",
+    "description": "Writing-focused floating bar that rewrites, proofreads, and continues text in any app.",
+    "tags": [
+      "macos"
+    ]
+  },
+  {
+    "name": "Friday",
+    "category": "Floating bar / hotkey assistants",
+    "url": "https://friday.app",
+    "description": "Productivity-oriented hotkey assistant that bundles calendar, tasks, and AI Q&A behind a single shortcut.",
+    "tags": [
+      "macos"
+    ]
+  },
+  {
+    "name": "Highlight AI",
+    "category": "Floating bar / hotkey assistants",
+    "url": "https://highlightai.com",
+    "description": "Always-on context-capture assistant with audio transcription and a Spotlight-style hotkey for asking about whatever's on screen.",
+    "tags": [
+      "macos",
+      "windows"
+    ]
+  },
+  {
+    "name": "Jarvis",
+    "category": "Floating bar / hotkey assistants",
+    "url": "https://getjarvis.eu",
+    "description": "EU-hosted floating-bar assistant with screen capture and 30+ cloud connectors (Gmail, Calendar, Drive, Slack, Notion, GitHub, etc.).",
+    "tags": [
+      "eu-hosted",
+      "macos",
+      "windows",
+      "linux"
+    ]
+  },
+  {
+    "name": "MacGPT",
+    "category": "Floating bar / hotkey assistants",
+    "url": "https://www.macgpt.com",
+    "description": "Lightweight menu-bar and inline GPT wrapper for macOS with global-shortcut summoning.",
+    "tags": [
+      "macos"
+    ]
+  },
+  {
+    "name": "Quill",
+    "category": "Floating bar / hotkey assistants",
+    "url": "https://quillbot.com",
+    "description": "Writing assistant with a hotkey overlay for rewriting, summarization, and grammar fixes inside any app.",
+    "tags": [
+      "macos",
+      "windows",
+      "web"
+    ]
+  },
+  {
+    "name": "Raycast AI",
+    "category": "Floating bar / hotkey assistants",
+    "url": "https://raycast.com/ai",
+    "description": "Spotlight-replacement launcher with built-in AI chat, Quick AI commands, and AI Extensions for connected apps.",
+    "tags": [
+      "macos",
+      "windows"
+    ]
+  },
+  {
+    "name": "Saner.AI",
+    "category": "Floating bar / hotkey assistants",
+    "url": "https://saner.ai",
+    "description": "Memory-focused hotkey assistant that builds a personal knowledge graph from notes, emails, and chats.",
+    "tags": [
+      "macos",
+      "windows"
+    ]
+  },
+  {
+    "name": "Spotlight",
+    "category": "Floating bar / hotkey assistants",
+    "url": "https://support.apple.com/guide/mac-help/search-with-spotlight-mchlp1008/mac",
+    "description": "Apple's built-in launcher, now surfacing Apple Intelligence answers, summaries, and writing tools alongside file search.",
+    "tags": [
+      "macos"
+    ]
+  },
+  {
+    "name": "TypingMind",
+    "category": "Floating bar / hotkey assistants",
+    "url": "https://www.typingmind.com",
+    "description": "Multi-model chat client installable as a PWA with a global hotkey extension and plugin marketplace.",
+    "tags": [
+      "macos",
+      "windows",
+      "web"
+    ]
+  },
+  {
+    "name": "Wispr Flow",
+    "category": "Floating bar / hotkey assistants",
+    "url": "https://wisprflow.ai",
+    "description": "Voice-to-text overlay with AI cleanup that fires from a hotkey and types into any focused field.",
+    "tags": [
+      "macos",
+      "windows"
+    ]
+  },
+  {
+    "name": "Jan",
+    "category": "Chat-style desktop apps",
+    "url": "https://jan.ai",
+    "description": "Open-source ChatGPT-style desktop app that runs local models out of the box and supports remote provider keys.",
+    "tags": [
+      "open-source",
+      "macos",
+      "windows",
+      "linux"
+    ]
+  },
+  {
+    "name": "LM Studio",
+    "category": "Chat-style desktop apps",
+    "url": "https://lmstudio.ai",
+    "description": "Native desktop app for downloading and chatting with local open-weight models, with an OpenAI-compatible local server.",
+    "tags": [
+      "macos",
+      "windows",
+      "linux"
+    ]
+  },
+  {
+    "name": "Aleph Alpha",
+    "category": "Chat-style desktop apps",
+    "url": "https://aleph-alpha.com",
+    "description": "German enterprise AI provider with desktop-installable Pharia chat UI for regulated industries.",
+    "tags": [
+      "eu-hosted",
+      "web"
+    ]
+  },
+  {
+    "name": "ChatGPT Desktop",
+    "category": "Chat-style desktop apps",
+    "url": "https://openai.com/chatgpt/desktop/",
+    "description": "OpenAI's native desktop client with Companion mode for screen sharing and developer integrations.",
+    "tags": [
+      "macos",
+      "windows"
+    ]
+  },
+  {
+    "name": "Claude Desktop",
+    "category": "Chat-style desktop apps",
+    "url": "https://claude.ai/download",
+    "description": "Anthropic's native client with Model Context Protocol (MCP) support and local tool integration.",
+    "tags": [
+      "macos",
+      "windows"
+    ]
+  },
+  {
+    "name": "Gemini Desktop",
+    "category": "Chat-style desktop apps",
+    "url": "https://gemini.google.com",
+    "description": "Google's Gemini available as an installable web app with native shortcuts and OS-level summon.",
+    "tags": [
+      "macos",
+      "windows",
+      "web"
+    ]
+  },
+  {
+    "name": "Krea Chat",
+    "category": "Chat-style desktop apps",
+    "url": "https://www.krea.ai",
+    "description": "Creative-tools workspace with a chat front-end for image, video, and edit workflows.",
+    "tags": [
+      "web"
+    ]
+  },
+  {
+    "name": "Mistral Le Chat",
+    "category": "Chat-style desktop apps",
+    "url": "https://chat.mistral.ai",
+    "description": "Mistral's flagship chat experience, web-first with native mobile apps and an installable PWA on desktop.",
+    "tags": [
+      "eu-hosted",
+      "web",
+      "mobile"
+    ]
+  },
+  {
+    "name": "Perplexity Desktop",
+    "category": "Chat-style desktop apps",
+    "url": "https://www.perplexity.ai/download",
+    "description": "Search-grounded answer engine with a native desktop client and Comet browser.",
+    "tags": [
+      "macos",
+      "windows"
+    ]
+  },
+  {
+    "name": "Pi",
+    "category": "Chat-style desktop apps",
+    "url": "https://pi.ai",
+    "description": "Inflection AI's conversational assistant with installable web app for desktop and dedicated mobile clients.",
+    "tags": [
+      "web",
+      "mobile"
+    ]
+  },
+  {
+    "name": "Pieces for Developers",
+    "category": "Chat-style desktop apps",
+    "url": "https://pieces.app",
+    "description": "Developer-focused desktop hub combining snippets, chat, and screenshot OCR with multiple LLM backends.",
+    "tags": [
+      "macos",
+      "windows",
+      "linux"
+    ]
+  },
+  {
+    "name": "Continue.dev",
+    "category": "Screen-aware AI",
+    "url": "https://continue.dev",
+    "description": "Open-source IDE assistant that's editor-aware: it reads open files, terminals, and selection to ground its answers.",
+    "tags": [
+      "open-source",
+      "macos",
+      "windows",
+      "linux"
+    ]
+  },
+  {
+    "name": "Apple Intelligence",
+    "category": "Screen-aware AI",
+    "url": "https://www.apple.com/apple-intelligence/",
+    "description": "On-device screen context for supported Apple apps via Writing Tools and ChatGPT handoff in supported macOS versions.",
+    "tags": [
+      "macos"
+    ]
+  },
+  {
+    "name": "ChatGPT Vision",
+    "category": "Screen-aware AI",
+    "url": "https://openai.com/chatgpt",
+    "description": "Manual screenshot upload and Companion screen-share in the desktop client for visual Q&A.",
+    "tags": [
+      "macos",
+      "windows"
+    ]
+  },
+  {
+    "name": "Cluely",
+    "category": "Screen-aware AI",
+    "url": "https://cluely.com",
+    "description": "Transparent overlay that watches the screen and prompts answers during live calls.",
+    "tags": [
+      "macos",
+      "windows"
+    ]
+  },
+  {
+    "name": "Frizz",
+    "category": "Screen-aware AI",
+    "url": "https://frizz.ai",
+    "description": "Early-stage screen-context assistant that turns selections into queries.",
+    "tags": [
+      "macos"
+    ]
+  },
+  {
+    "name": "Highlight AI",
+    "category": "Screen-aware AI",
+    "url": "https://highlightai.com",
+    "description": "Continuous screen-context capture with rolling audio buffer and hotkey-summoned chat.",
+    "tags": [
+      "macos",
+      "windows"
+    ]
+  },
+  {
+    "name": "Jarvis",
+    "category": "Screen-aware AI",
+    "url": "https://getjarvis.eu",
+    "description": "Screenshot-based screen awareness with optional region selection and OCR before sending to the model.",
+    "tags": [
+      "eu-hosted",
+      "macos",
+      "windows",
+      "linux"
+    ]
+  },
+  {
+    "name": "Microsoft Copilot Vision",
+    "category": "Screen-aware AI",
+    "url": "https://www.microsoft.com/copilot",
+    "description": "Edge-integrated screen vision that can see and discuss browser tabs alongside the Windows Copilot key.",
+    "tags": [
+      "windows"
+    ]
+  },
+  {
+    "name": "Pi with Vision",
+    "category": "Screen-aware AI",
+    "url": "https://pi.ai",
+    "description": "Adds screen-share capability to the conversational interface in supported clients.",
+    "tags": [
+      "web"
+    ]
+  },
+  {
+    "name": "Whisper.cpp",
+    "category": "Voice-first assistants",
+    "url": "https://github.com/ggerganov/whisper.cpp",
+    "description": "High-performance C/C++ port of OpenAI Whisper used by many local transcription apps; runnable as a CLI on every desktop.",
+    "tags": [
+      "open-source",
+      "macos",
+      "windows",
+      "linux"
+    ]
+  },
+  {
+    "name": "Aiko",
+    "category": "Voice-first assistants",
+    "url": "https://sindresorhus.com/aiko",
+    "description": "Local Whisper transcription app with one-click file or microphone capture and AI-assisted cleanup.",
+    "tags": [
+      "macos"
+    ]
+  },
+  {
+    "name": "DictaFlow",
+    "category": "Voice-first assistants",
+    "url": "https://dictaflow.io",
+    "description": "Hold-to-talk dictation with custom vocabulary and typing output for Citrix/RDP.",
+    "tags": [
+      "macos",
+      "windows"
+    ]
+  },
+  {
+    "name": "Fireflies.ai",
+    "category": "Voice-first assistants",
+    "url": "https://fireflies.ai",
+    "description": "Meeting transcription and summarization with a desktop helper for live capture across Zoom, Meet, and Teams.",
+    "tags": [
+      "web",
+      "mobile"
+    ]
+  },
+  {
+    "name": "Granola",
+    "category": "Voice-first assistants",
+    "url": "https://granola.ai",
+    "description": "AI meeting notes that listen alongside any video call and produce structured summaries.",
+    "tags": [
+      "macos",
+      "windows"
+    ]
+  },
+  {
+    "name": "Krisp",
+    "category": "Voice-first assistants",
+    "url": "https://krisp.ai",
+    "description": "Noise cancellation plus AI meeting transcription and note generation in a single desktop agent.",
+    "tags": [
+      "macos",
+      "windows"
+    ]
+  },
+  {
+    "name": "MacWhisper",
+    "category": "Voice-first assistants",
+    "url": "https://goodsnooze.gumroad.com/l/macwhisper",
+    "description": "Mac-native Whisper wrapper with batch transcription, podcast workflow, and AI summaries.",
+    "tags": [
+      "macos"
+    ]
+  },
+  {
+    "name": "Otter.ai",
+    "category": "Voice-first assistants",
+    "url": "https://otter.ai",
+    "description": "Long-running meeting transcription product with a desktop assistant for real-time capture and chat over transcripts.",
+    "tags": [
+      "macos",
+      "web",
+      "mobile"
+    ]
+  },
+  {
+    "name": "Superwhisper",
+    "category": "Voice-first assistants",
+    "url": "https://superwhisper.com",
+    "description": "Local-first voice dictation with AI rewriting modes and per-app prompts.",
+    "tags": [
+      "macos"
+    ]
+  },
+  {
+    "name": "Voiceflow",
+    "category": "Voice-first assistants",
+    "url": "https://www.voiceflow.com",
+    "description": "Voice-agent design platform used to build custom voice assistants for desktop and embedded apps.",
+    "tags": [
+      "web"
+    ]
+  },
+  {
+    "name": "Wispr Flow",
+    "category": "Voice-first assistants",
+    "url": "https://wisprflow.ai",
+    "description": "Hotkey voice-to-text with AI cleanup that types into any focused field, optimized for low-latency dictation.",
+    "tags": [
+      "macos",
+      "windows"
+    ]
+  },
+  {
+    "name": "Aider",
+    "category": "Code-focused assistants",
+    "url": "https://aider.chat",
+    "description": "Terminal-based AI pair programmer that edits Git repos and commits its changes.",
+    "tags": [
+      "open-source",
+      "macos",
+      "windows",
+      "linux"
+    ]
+  },
+  {
+    "name": "Continue.dev",
+    "category": "Code-focused assistants",
+    "url": "https://continue.dev",
+    "description": "Open-source AI code assistant for VS Code and JetBrains with BYOK model support.",
+    "tags": [
+      "open-source",
+      "macos",
+      "windows",
+      "linux"
+    ]
+  },
+  {
+    "name": "OpenHands",
+    "category": "Code-focused assistants",
+    "url": "https://github.com/All-Hands-AI/OpenHands",
+    "description": "Open-source autonomous coding agent that runs locally and integrates with multiple LLM backends.",
+    "tags": [
+      "open-source",
+      "macos",
+      "windows",
+      "linux"
+    ]
+  },
+  {
+    "name": "Amazon Q Developer (formerly CodeWhisperer)",
+    "category": "Code-focused assistants",
+    "url": "https://aws.amazon.com/q/developer/",
+    "description": "AWS code assistant integrated into major IDEs with cloud-aware completions and refactors.",
+    "tags": [
+      "macos",
+      "windows",
+      "linux"
+    ]
+  },
+  {
+    "name": "AskCodi",
+    "category": "Code-focused assistants",
+    "url": "https://www.askcodi.com",
+    "description": "IDE plugin and web client offering code generation, explanation, and test scaffolding.",
+    "tags": [
+      "macos",
+      "windows",
+      "linux"
+    ]
+  },
+  {
+    "name": "Augment Code",
+    "category": "Code-focused assistants",
+    "url": "https://www.augmentcode.com",
+    "description": "Codebase-aware coding assistant focused on large monorepos with context retrieval across millions of lines.",
+    "tags": [
+      "macos",
+      "windows",
+      "linux"
+    ]
+  },
+  {
+    "name": "Bito",
+    "category": "Code-focused assistants",
+    "url": "https://bito.ai",
+    "description": "IDE plugin for code review, generation, and AI commit assistance across VS Code, JetBrains, and the CLI.",
+    "tags": [
+      "macos",
+      "windows",
+      "linux"
+    ]
+  },
+  {
+    "name": "Codeium",
+    "category": "Code-focused assistants",
+    "url": "https://codeium.com",
+    "description": "Free AI code completion plugin supporting most popular IDEs.",
+    "tags": [
+      "macos",
+      "windows",
+      "linux"
+    ]
+  },
+  {
+    "name": "CodiumAI / Qodo",
+    "category": "Code-focused assistants",
+    "url": "https://www.qodo.ai",
+    "description": "Code-integrity assistant emphasizing test generation, PR review, and behavior coverage.",
+    "tags": [
+      "macos",
+      "windows",
+      "linux"
+    ]
+  },
+  {
+    "name": "Cursor",
+    "category": "Code-focused assistants",
+    "url": "https://cursor.com",
+    "description": "AI-first code editor fork of VS Code with Composer multi-file agent and inline edits.",
+    "tags": [
+      "macos",
+      "windows",
+      "linux"
+    ]
+  },
+  {
+    "name": "GitHub Copilot",
+    "category": "Code-focused assistants",
+    "url": "https://github.com/features/copilot",
+    "description": "Microsoft/GitHub AI pair programmer available across VS Code, JetBrains, Vim, and Visual Studio.",
+    "tags": [
+      "macos",
+      "windows",
+      "linux"
+    ]
+  },
+  {
+    "name": "Replit AI",
+    "category": "Code-focused assistants",
+    "url": "https://replit.com/ai",
+    "description": "Cloud IDE with built-in AI agent, available as an installable desktop PWA.",
+    "tags": [
+      "web"
+    ]
+  },
+  {
+    "name": "Sourcegraph Cody",
+    "category": "Code-focused assistants",
+    "url": "https://sourcegraph.com/cody",
+    "description": "AI assistant tuned for large codebases with deep code-search grounding.",
+    "tags": [
+      "macos",
+      "windows",
+      "linux"
+    ]
+  },
+  {
+    "name": "Tabnine",
+    "category": "Code-focused assistants",
+    "url": "https://www.tabnine.com",
+    "description": "Long-running AI completion product with on-prem and air-gapped deployment options.",
+    "tags": [
+      "macos",
+      "windows",
+      "linux"
+    ]
+  },
+  {
+    "name": "Windsurf",
+    "category": "Code-focused assistants",
+    "url": "https://windsurf.com",
+    "description": "AI code editor from the Codeium team with Cascade agent mode and supercomplete.",
+    "tags": [
+      "macos",
+      "windows",
+      "linux"
+    ]
+  },
+  {
+    "name": "Anytype",
+    "category": "Note-taking + memory",
+    "url": "https://anytype.io",
+    "description": "Local-first, P2P notes and objects platform with experimental AI features for summarization and search.",
+    "tags": [
+      "open-source",
+      "macos",
+      "windows",
+      "linux",
+      "mobile"
+    ]
+  },
+  {
+    "name": "Logseq",
+    "category": "Note-taking + memory",
+    "url": "https://logseq.com",
+    "description": "Open-source outliner and knowledge graph with community-built AI plugins for chat-over-notes.",
+    "tags": [
+      "open-source",
+      "macos",
+      "windows",
+      "linux"
+    ]
+  },
+  {
+    "name": "Obsidian",
+    "category": "Note-taking + memory",
+    "url": "https://obsidian.md",
+    "description": "Local-first Markdown note app with a rich plugin ecosystem of AI assistants (Smart Connections, Copilot, Text Generator, etc.).",
+    "tags": [
+      "macos",
+      "windows",
+      "linux"
+    ]
+  },
+  {
+    "name": "Capacities",
+    "category": "Note-taking + memory",
+    "url": "https://capacities.io",
+    "description": "Object-based notes app with AI commands for summarization and entity extraction.",
+    "tags": [
+      "macos",
+      "windows",
+      "web"
+    ]
+  },
+  {
+    "name": "HelloPushpin / Pushpin",
+    "category": "Note-taking + memory",
+    "url": "https://www.hellopushpin.com",
+    "description": "Mac quick-capture and AI search over personal notes and links.",
+    "tags": [
+      "macos"
+    ]
+  },
+  {
+    "name": "Jarvis",
+    "category": "Note-taking + memory",
+    "url": "https://getjarvis.eu",
+    "description": "Floating assistant with persistent memory layers that learn from your conversations and connected app data.",
+    "tags": [
+      "eu-hosted",
+      "macos",
+      "windows",
+      "linux"
+    ]
+  },
+  {
+    "name": "Mem",
+    "category": "Note-taking + memory",
+    "url": "https://get.mem.ai",
+    "description": "AI-native note-taking that auto-organizes and answers questions across your second brain.",
+    "tags": [
+      "macos",
+      "windows",
+      "web"
+    ]
+  },
+  {
+    "name": "Notion AI",
+    "category": "Note-taking + memory",
+    "url": "https://www.notion.so/product/ai",
+    "description": "AI features inside the Notion workspace for writing, Q&A, and database actions.",
+    "tags": [
+      "macos",
+      "windows",
+      "web"
+    ]
+  },
+  {
+    "name": "Reflect",
+    "category": "Note-taking + memory",
+    "url": "https://reflect.app",
+    "description": "Daily-note app with built-in GPT-powered chat and backlinks.",
+    "tags": [
+      "macos",
+      "windows",
+      "mobile"
+    ]
+  },
+  {
+    "name": "Remio",
+    "category": "Note-taking + memory",
+    "url": "https://remio.ai",
+    "description": "Searches files, webpages, meeting notes and other saved context with local or cloud models.",
+    "tags": [
+      "macos",
+      "windows"
+    ]
+  },
+  {
+    "name": "Roam Research",
+    "category": "Note-taking + memory",
+    "url": "https://roamresearch.com",
+    "description": "Bidirectional-linking outliner with first-party AI add-ons and many community AI extensions.",
+    "tags": [
+      "web"
+    ]
+  },
+  {
+    "name": "Saner.AI",
+    "category": "Note-taking + memory",
+    "url": "https://saner.ai",
+    "description": "Personal memory assistant that builds a knowledge graph from your notes, chats, and connected apps.",
+    "tags": [
+      "macos",
+      "windows"
+    ]
+  },
+  {
+    "name": "Screenpipe",
+    "category": "Note-taking + memory",
+    "url": "https://screenpipe.com",
+    "description": "Captures screen and audio locally for AI search, with optional cloud features that can transmit context.",
+    "tags": [
+      "macos",
+      "windows",
+      "linux"
+    ]
+  },
+  {
+    "name": "Tana",
+    "category": "Note-taking + memory",
+    "url": "https://tana.inc",
+    "description": "Outliner with supertags and built-in AI commands for entity extraction and Q&A.",
+    "tags": [
+      "macos",
+      "web"
+    ]
+  },
+  {
+    "name": "Avoma",
+    "category": "Meeting + transcription",
+    "url": "https://www.avoma.com",
+    "description": "Meeting lifecycle assistant covering scheduling, recording, transcription, and revenue intelligence.",
+    "tags": [
+      "web"
+    ]
+  },
+  {
+    "name": "echo99",
+    "category": "Meeting + transcription",
+    "url": "https://www.echo99.app/",
+    "description": "Records calls and creates speaker-labelled transcripts and meeting summaries on the Mac.",
+    "tags": [
+      "macos"
+    ]
+  },
+  {
+    "name": "Fathom",
+    "category": "Meeting + transcription",
+    "url": "https://fathom.video",
+    "description": "Free meeting recorder with AI summaries and CRM sync, popular as a Zoom companion.",
+    "tags": [
+      "web"
+    ]
+  },
+  {
+    "name": "Fireflies.ai",
+    "category": "Meeting + transcription",
+    "url": "https://fireflies.ai",
+    "description": "Multi-platform meeting bot with summaries, search, and integrations across CRMs.",
+    "tags": [
+      "web",
+      "mobile"
+    ]
+  },
+  {
+    "name": "Granola",
+    "category": "Meeting + transcription",
+    "url": "https://granola.ai",
+    "description": "Note-first meeting assistant that augments your typed notes with AI-generated structure.",
+    "tags": [
+      "macos",
+      "windows"
+    ]
+  },
+  {
+    "name": "Krisp",
+    "category": "Meeting + transcription",
+    "url": "https://krisp.ai",
+    "description": "Noise-cancellation utility that's grown into a full meeting AI with summaries and recordings.",
+    "tags": [
+      "macos",
+      "windows"
+    ]
+  },
+  {
+    "name": "Limitless AI",
+    "category": "Meeting + transcription",
+    "url": "https://www.limitless.ai",
+    "description": "Always-listening meeting companion with an optional wearable pendant and personalized recall.",
+    "tags": [
+      "macos",
+      "windows"
+    ]
+  },
+  {
+    "name": "Otter.ai",
+    "category": "Meeting + transcription",
+    "url": "https://otter.ai",
+    "description": "One of the original AI meeting transcription products with chat-over-transcripts.",
+    "tags": [
+      "macos",
+      "web",
+      "mobile"
+    ]
+  },
+  {
+    "name": "Read.ai",
+    "category": "Meeting + transcription",
+    "url": "https://read.ai",
+    "description": "Meeting analytics platform with summaries, sentiment, and topic tracking.",
+    "tags": [
+      "web"
+    ]
+  },
+  {
+    "name": "Spinach",
+    "category": "Meeting + transcription",
+    "url": "https://www.spinach.io",
+    "description": "Sales- and engineering-standup-focused meeting assistant with templated outputs.",
+    "tags": [
+      "web"
+    ]
+  },
+  {
+    "name": "Tactiq",
+    "category": "Meeting + transcription",
+    "url": "https://tactiq.io",
+    "description": "Browser-based live transcription and AI follow-up for Google Meet, Zoom, and Teams.",
+    "tags": [
+      "web"
+    ]
+  },
+  {
+    "name": "Activepieces",
+    "category": "Workflow automation",
+    "url": "https://www.activepieces.com",
+    "description": "Open-source workflow automation alternative to Zapier with AI step blocks.",
+    "tags": [
+      "open-source",
+      "web"
+    ]
+  },
+  {
+    "name": "n8n",
+    "category": "Workflow automation",
+    "url": "https://n8n.io",
+    "description": "Fair-code workflow automation platform with self-hostable desktop and server install and dedicated AI Agent nodes.",
+    "tags": [
+      "open-source",
+      "macos",
+      "windows",
+      "linux",
+      "web"
+    ]
+  },
+  {
+    "name": "Bardeen",
+    "category": "Workflow automation",
+    "url": "https://www.bardeen.ai",
+    "description": "Browser- and desktop-companion automation platform with an AI agent that builds and runs workflows.",
+    "tags": [
+      "web"
+    ]
+  },
+  {
+    "name": "Browse AI",
+    "category": "Workflow automation",
+    "url": "https://www.browse.ai",
+    "description": "Web data extraction and monitoring with AI agents that turn pages into structured data.",
+    "tags": [
+      "web"
+    ]
+  },
+  {
+    "name": "Lindy AI",
+    "category": "Workflow automation",
+    "url": "https://www.lindy.ai",
+    "description": "Build-your-own AI employee platform with email, calendar, and CRM triggers.",
+    "tags": [
+      "web"
+    ]
+  },
+  {
+    "name": "Make",
+    "category": "Workflow automation",
+    "url": "https://www.make.com",
+    "description": "Visual automation platform with AI modules and OpenAI/Anthropic integrations.",
+    "tags": [
+      "web"
+    ]
+  },
+  {
+    "name": "Relay.app",
+    "category": "Workflow automation",
+    "url": "https://www.relay.app",
+    "description": "Automation platform with AI steps and explicit human-in-the-loop checkpoints.",
+    "tags": [
+      "web"
+    ]
+  },
+  {
+    "name": "Zapier",
+    "category": "Workflow automation",
+    "url": "https://zapier.com/ai",
+    "description": "Long-running automation hub with AI actions, Copilot builder, and Zapier Agents.",
+    "tags": [
+      "web"
+    ]
+  },
+  {
+    "name": "Brave Leo",
+    "category": "Privacy-first / EU-hosted",
+    "url": "https://brave.com/leo/",
+    "description": "Privacy-focused AI assistant built into the Brave browser with anonymous routing and BYOK support.",
+    "tags": [
+      "open-source",
+      "macos",
+      "windows",
+      "linux"
+    ]
+  },
+  {
+    "name": "Jan",
+    "category": "Privacy-first / EU-hosted",
+    "url": "https://jan.ai",
+    "description": "Open-source desktop AI that runs entirely offline against local models by default.",
+    "tags": [
+      "open-source",
+      "macos",
+      "windows",
+      "linux"
+    ]
+  },
+  {
+    "name": "LocalAI",
+    "category": "Privacy-first / EU-hosted",
+    "url": "https://localai.io",
+    "description": "OpenAI-compatible API gateway for running open-weight models locally with no data leaving the machine.",
+    "tags": [
+      "open-source",
+      "macos",
+      "windows",
+      "linux"
+    ]
+  },
+  {
+    "name": "Ollama",
+    "category": "Privacy-first / EU-hosted",
+    "url": "https://ollama.com",
+    "description": "Local LLM runner with a simple CLI and growing ecosystem of desktop front-ends.",
+    "tags": [
+      "open-source",
+      "macos",
+      "windows",
+      "linux"
+    ]
+  },
+  {
+    "name": "Aleph Alpha",
+    "category": "Privacy-first / EU-hosted",
+    "url": "https://aleph-alpha.com",
+    "description": "German sovereign-AI provider for enterprises in regulated EU industries.",
+    "tags": [
+      "eu-hosted",
+      "web"
+    ]
+  },
+  {
+    "name": "DeepL Write",
+    "category": "Privacy-first / EU-hosted",
+    "url": "https://www.deepl.com/write",
+    "description": "German AI writing assistant with strict EU data handling, desktop and browser clients.",
+    "tags": [
+      "eu-hosted",
+      "macos",
+      "windows",
+      "web"
+    ]
+  },
+  {
+    "name": "Jarvis",
+    "category": "Privacy-first / EU-hosted",
+    "url": "https://getjarvis.eu",
+    "description": "EU-hosted floating assistant with GDPR-first defaults, encrypted token storage, and EU model routing.",
+    "tags": [
+      "eu-hosted",
+      "macos",
+      "windows",
+      "linux"
+    ]
+  },
+  {
+    "name": "Local AI Studio",
+    "category": "Privacy-first / EU-hosted",
+    "url": "https://localaistudio.com",
+    "description": "Desktop app for running and managing local model deployments with privacy guarantees.",
+    "tags": [
+      "macos",
+      "windows",
+      "linux"
+    ]
+  },
+  {
+    "name": "Mistral Le Chat",
+    "category": "Privacy-first / EU-hosted",
+    "url": "https://chat.mistral.ai",
+    "description": "French chat product backed by Mistral's open-weight and proprietary models.",
+    "tags": [
+      "eu-hosted",
+      "web",
+      "mobile"
+    ]
+  },
+  {
+    "name": "Lumo in Proton Mail (formerly Proton Scribe)",
+    "category": "Privacy-first / EU-hosted",
+    "url": "https://proton.me/support/lumo-in-mail-writing-assistant",
+    "description": "Drafts and revises messages inside Proton Mail.",
+    "tags": [
+      "eu-hosted",
+      "macos",
+      "windows",
+      "linux",
+      "web"
+    ]
+  },
+  {
+    "name": "AnythingLLM",
+    "category": "Open source / self-hosted",
+    "url": "https://anythingllm.com",
+    "description": "Self-hostable AI desktop and server app with document chat, agents, and multi-user workspaces.",
+    "tags": [
+      "open-source",
+      "macos",
+      "windows",
+      "linux"
+    ]
+  },
+  {
+    "name": "BetterChatGPT",
+    "category": "Open source / self-hosted",
+    "url": "https://github.com/ztjhz/BetterChatGPT",
+    "description": "Open-source web UI for OpenAI-compatible APIs, deployable as a desktop PWA.",
+    "tags": [
+      "open-source",
+      "web"
+    ]
+  },
+  {
+    "name": "Chatbot UI",
+    "category": "Open source / self-hosted",
+    "url": "https://github.com/mckaywrigley/chatbot-ui",
+    "description": "Popular open-source chat UI template that can be self-hosted and packaged for desktop.",
+    "tags": [
+      "open-source",
+      "web"
+    ]
+  },
+  {
+    "name": "Hugging Chat",
+    "category": "Open source / self-hosted",
+    "url": "https://huggingface.co/chat",
+    "description": "Hugging Face's open chat interface fronting open-weight models, installable as a PWA.",
+    "tags": [
+      "open-source",
+      "web"
+    ]
+  },
+  {
+    "name": "Jan",
+    "category": "Open source / self-hosted",
+    "url": "https://jan.ai",
+    "description": "Open-source ChatGPT-alternative with built-in local model serving and remote provider keys.",
+    "tags": [
+      "open-source",
+      "macos",
+      "windows",
+      "linux"
+    ]
+  },
+  {
+    "name": "KoboldAI",
+    "category": "Open source / self-hosted",
+    "url": "https://github.com/KoboldAI/KoboldAI-Client",
+    "description": "Long-running open-source local AI client originally focused on story generation, now with chat modes.",
+    "tags": [
+      "open-source",
+      "macos",
+      "windows",
+      "linux"
+    ]
+  },
+  {
+    "name": "LibreChat",
+    "category": "Open source / self-hosted",
+    "url": "https://www.librechat.ai",
+    "description": "Self-hostable, multi-provider clone of ChatGPT with plugins, presets, and multi-user auth.",
+    "tags": [
+      "open-source",
+      "web"
+    ]
+  },
+  {
+    "name": "OpenWebUI",
+    "category": "Open source / self-hosted",
+    "url": "https://openwebui.com",
+    "description": "Polished web UI for Ollama and OpenAI-compatible backends, runnable in Docker on any desktop.",
+    "tags": [
+      "open-source",
+      "web"
+    ]
+  },
+  {
+    "name": "Orkas",
+    "category": "Open source / self-hosted",
+    "url": "https://orkas.ai/",
+    "description": "Coordinates specialist AI agents through a desktop chat workspace.",
+    "tags": [
+      "open-source",
+      "macos",
+      "windows"
+    ]
+  },
+  {
+    "name": "OSTUM Desktop",
+    "category": "Open source / self-hosted",
+    "url": "https://ranis2023.github.io/ostum-desktop/en/",
+    "description": "Runs a local model for chat, photo analysis and document review on Windows.",
+    "tags": [
+      "open-source",
+      "windows"
+    ]
+  },
+  {
+    "name": "text-generation-webui",
+    "category": "Open source / self-hosted",
+    "url": "https://github.com/oobabooga/text-generation-webui",
+    "description": "Gradio-based local LLM web UI (\"oobabooga\") with deep configuration for power users.",
+    "tags": [
+      "open-source",
+      "macos",
+      "windows",
+      "linux"
+    ]
+  },
+  {
+    "name": "GPT4All",
+    "category": "Open source / self-hosted",
+    "url": "https://www.nomic.ai/gpt4all",
+    "description": "Cross-platform desktop app for running local open-weight models with built-in chat and RAG.",
+    "tags": [
+      "open-source",
+      "macos",
+      "windows",
+      "linux"
+    ]
+  },
+  {
+    "name": "LM Studio",
+    "category": "Open source / self-hosted",
+    "url": "https://lmstudio.ai",
+    "description": "Native desktop app for downloading, running, and serving local models.",
+    "tags": [
+      "macos",
+      "windows",
+      "linux"
+    ]
+  },
+  {
+    "name": "LocalAI",
+    "category": "Open source / self-hosted",
+    "url": "https://localai.io",
+    "description": "OpenAI-compatible local model gateway supporting LLMs, embeddings, vision, and audio.",
+    "tags": [
+      "open-source",
+      "macos",
+      "windows",
+      "linux"
+    ]
+  },
+  {
+    "name": "Ollama",
+    "category": "Open source / self-hosted",
+    "url": "https://ollama.com",
+    "description": "Simple CLI and HTTP server for running open-weight models locally, embedded by many desktop UIs.",
+    "tags": [
+      "open-source",
+      "macos",
+      "windows",
+      "linux"
+    ]
+  },
+  {
+    "name": "Aider",
+    "category": "Open source / self-hosted",
+    "url": "https://aider.chat",
+    "description": "Terminal AI pair programmer with Git integration.",
+    "tags": [
+      "open-source",
+      "macos",
+      "windows",
+      "linux"
+    ]
+  },
+  {
+    "name": "Continue.dev",
+    "category": "Open source / self-hosted",
+    "url": "https://continue.dev",
+    "description": "Open-source AI assistant for VS Code and JetBrains.",
+    "tags": [
+      "open-source",
+      "macos",
+      "windows",
+      "linux"
+    ]
+  },
+  {
+    "name": "OpenHands",
+    "category": "Open source / self-hosted",
+    "url": "https://github.com/All-Hands-AI/OpenHands",
+    "description": "Open-source autonomous coding agent platform.",
+    "tags": [
+      "open-source",
+      "macos",
+      "windows",
+      "linux"
+    ]
+  },
+  {
+    "name": "Cline",
+    "category": "Multi-model routers (BYOK)",
+    "url": "https://cline.bot",
+    "description": "Open-source coding agent for VS Code that works with any LLM provider via API keys.",
+    "tags": [
+      "open-source",
+      "macos",
+      "windows",
+      "linux"
+    ]
+  },
+  {
+    "name": "LibreChat",
+    "category": "Multi-model routers (BYOK)",
+    "url": "https://www.librechat.ai",
+    "description": "Self-hostable multi-provider chat with presets, agents, and plugin tools.",
+    "tags": [
+      "open-source",
+      "web"
+    ]
+  },
+  {
+    "name": "Witsy",
+    "category": "Multi-model routers (BYOK)",
+    "url": "https://witsyai.com",
+    "description": "Cross-platform desktop AI client supporting OpenAI, Anthropic, Mistral, Ollama, and more behind one UI.",
+    "tags": [
+      "open-source",
+      "macos",
+      "windows",
+      "linux"
+    ]
+  },
+  {
+    "name": "BoltAI",
+    "category": "Multi-model routers (BYOK)",
+    "url": "https://boltai.com",
+    "description": "Mac-native multi-model client with first-class BYOK support.",
+    "tags": [
+      "macos"
+    ]
+  },
+  {
+    "name": "Chatbox",
+    "category": "Multi-model routers (BYOK)",
+    "url": "https://chatboxai.app",
+    "description": "Desktop AI client supporting multiple LLM providers and local Ollama backends.",
+    "tags": [
+      "macos",
+      "windows",
+      "linux"
+    ]
+  },
+  {
+    "name": "Jarvis",
+    "category": "Multi-model routers (BYOK)",
+    "url": "https://getjarvis.eu",
+    "description": "EU floating assistant with internal multi-model routing across providers, optimized per request.",
+    "tags": [
+      "eu-hosted",
+      "macos",
+      "windows",
+      "linux"
+    ]
+  },
+  {
+    "name": "OpenRouter",
+    "category": "Multi-model routers (BYOK)",
+    "url": "https://openrouter.ai",
+    "description": "Routing service exposing dozens of models behind one OpenAI-compatible API used by most BYOK desktop clients.",
+    "tags": [
+      "web"
+    ]
+  },
+  {
+    "name": "TypingMind",
+    "category": "Multi-model routers (BYOK)",
+    "url": "https://www.typingmind.com",
+    "description": "BYOK chat client with a plugin marketplace and offline-capable PWA.",
+    "tags": [
+      "macos",
+      "windows",
+      "web"
+    ]
+  },
+  {
+    "name": "ChatGPT iOS / Android",
+    "category": "Mobile companions",
+    "url": "https://chatgpt.com/download/",
+    "description": "Official OpenAI mobile clients with voice mode and camera input.",
+    "tags": [
+      "mobile"
+    ]
+  },
+  {
+    "name": "Claude iOS / Android",
+    "category": "Mobile companions",
+    "url": "https://claude.ai/download",
+    "description": "Anthropic's official mobile clients with vision and Projects.",
+    "tags": [
+      "mobile"
+    ]
+  },
+  {
+    "name": "Perplexity iOS / Android",
+    "category": "Mobile companions",
+    "url": "https://www.perplexity.ai",
+    "description": "Mobile search-assistant app from Perplexity.",
+    "tags": [
+      "mobile"
+    ]
+  },
+  {
+    "name": "Pi mobile",
+    "category": "Mobile companions",
+    "url": "https://pi.ai",
+    "description": "Inflection's conversational mobile app emphasizing voice.",
+    "tags": [
+      "mobile"
+    ]
+  },
+  {
+    "name": "Poe",
+    "category": "Mobile companions",
+    "url": "https://poe.com",
+    "description": "Quora's multi-bot client offering many third-party AIs in one mobile app.",
+    "tags": [
+      "mobile",
+      "web"
+    ]
+  },
+  {
+    "name": "Alfred",
+    "category": "App-launcher AI",
+    "url": "https://www.alfredapp.com",
+    "description": "Classic macOS launcher with a workflow ecosystem hosting many community AI extensions.",
+    "tags": [
+      "macos"
+    ]
+  },
+  {
+    "name": "BetterTouchTool",
+    "category": "App-launcher AI",
+    "url": "https://folivora.ai",
+    "description": "Mac customization tool with floating menus that can call OpenAI-compatible APIs.",
+    "tags": [
+      "macos"
+    ]
+  },
+  {
+    "name": "Raycast AI",
+    "category": "App-launcher AI",
+    "url": "https://raycast.com/ai",
+    "description": "Cross-platform launcher with built-in AI chat, Quick AI, AI Commands, and connected AI Extensions.",
+    "tags": [
+      "macos",
+      "windows"
+    ]
+  },
+  {
+    "name": "Spotlight",
+    "category": "App-launcher AI",
+    "url": "https://support.apple.com/guide/mac-help/search-with-spotlight-mchlp1008/mac",
+    "description": "Apple's built-in launcher with Apple Intelligence answers and writing tools in supported regions.",
+    "tags": [
+      "macos"
+    ]
+  },
+  {
+    "name": "Ueli",
+    "category": "App-launcher AI",
+    "url": "https://ueli.app",
+    "description": "Open-source cross-platform launcher with plugin support for AI providers.",
+    "tags": [
+      "open-source",
+      "macos",
+      "windows",
+      "linux"
+    ]
+  },
+  {
+    "name": "Jarvis",
+    "category": "Email AI",
+    "url": "https://getjarvis.eu",
+    "description": "Floating assistant with deep Gmail and IMAP/SMTP connector support, drafting, triage, and conversation memory.",
+    "tags": [
+      "eu-hosted",
+      "macos",
+      "windows",
+      "linux"
+    ]
+  },
+  {
+    "name": "SaneBox",
+    "category": "Email AI",
+    "url": "https://www.sanebox.com",
+    "description": "Long-running AI email filtering service that organizes any mail account into focus folders.",
+    "tags": [
+      "web"
+    ]
+  },
+  {
+    "name": "Shortwave",
+    "category": "Email AI",
+    "url": "https://www.shortwave.com",
+    "description": "AI-native Gmail client with summary digests, AI search, and an assistant for drafting.",
+    "tags": [
+      "macos",
+      "windows",
+      "web"
+    ]
+  },
+  {
+    "name": "Superhuman AI",
+    "category": "Email AI",
+    "url": "https://superhuman.com/ai",
+    "description": "Premium speed-focused email client with AI triage, instant replies, and inbox split views.",
+    "tags": [
+      "macos",
+      "windows",
+      "mobile"
+    ]
+  },
+  {
+    "name": "Arc Search",
+    "category": "Browser-integrated AI",
+    "url": "https://arc.net/search",
+    "description": "AI-summarized search built into the Arc browser.",
+    "tags": [
+      "macos",
+      "mobile"
+    ]
+  },
+  {
+    "name": "Brave Leo",
+    "category": "Browser-integrated AI",
+    "url": "https://brave.com/leo/",
+    "description": "Privacy-focused in-browser AI assistant.",
+    "tags": [
+      "open-source",
+      "macos",
+      "windows",
+      "linux"
+    ]
+  },
+  {
+    "name": "Dia",
+    "category": "Browser-integrated AI",
+    "url": "https://www.diabrowser.com",
+    "description": "The Browser Company's AI-first follow-up to Arc with native chat sidebar and per-tab agents.",
+    "tags": [
+      "macos"
+    ]
+  },
+  {
+    "name": "Microsoft Copilot in Edge",
+    "category": "Browser-integrated AI",
+    "url": "https://www.microsoft.com/edge",
+    "description": "Browser sidebar AI tied to the Copilot key on supported PCs.",
+    "tags": [
+      "macos",
+      "windows"
+    ]
+  },
+  {
+    "name": "Opera Aria",
+    "category": "Browser-integrated AI",
+    "url": "https://www.opera.com/features/aria",
+    "description": "Built-in browser assistant from Opera with multi-model backends.",
+    "tags": [
+      "macos",
+      "windows",
+      "linux"
+    ]
+  },
+  {
+    "name": "Perplexity Comet",
+    "category": "Browser-integrated AI",
+    "url": "https://www.perplexity.ai/comet",
+    "description": "Perplexity's AI-first browser with an always-available answer sidebar.",
+    "tags": [
+      "macos",
+      "windows"
+    ]
+  },
+  {
+    "name": "Sigma AI Browser",
+    "category": "Browser-integrated AI",
+    "url": "https://www.sigmaos.com",
+    "description": "Workspace-style Mac browser with built-in AI commands and a Spotlight-like AI bar.",
+    "tags": [
+      "macos"
+    ]
+  }
+]

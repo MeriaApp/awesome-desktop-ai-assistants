@@ -29,3 +29,17 @@ class CatalogTests(unittest.TestCase):
         for text in [ITEM + END, START + ITEM]:
             with self.assertRaises(ValueError):
                 parse(text)
+
+
+class DirectoryTests(unittest.TestCase):
+    def test_published_data(self):
+        import csv
+        import json
+        from pathlib import Path
+
+        root = Path(__file__).parent
+        rows = parse((root / "README.md").read_text(encoding="utf-8"))
+        self.assertEqual(rows, json.loads((root / "web/catalog.json").read_text(encoding="utf-8")))
+        with (root / "web/catalog.csv").open(newline="", encoding="utf-8") as file:
+            csv_rows = list(csv.DictReader(file))
+        self.assertEqual(csv_rows, [dict(r, tags="|".join(r["tags"])) for r in rows])

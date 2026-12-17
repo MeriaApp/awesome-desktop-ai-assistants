@@ -71,3 +71,7 @@ A product qualifies for the list if:
 Discontinued products are removed.
 
 Run both commands locally before merging. The Catalog workflow is also available on demand from the Actions tab. To review a proposed README without executing contributor code, use the checker from your trusted checkout with `python3 catalog.py --check --file path/to/proposed/README.md`.
+
+## Web directory
+
+After editing README listings, run `python3 build_directory.py` and commit the regenerated `web/catalog.json` and `web/catalog.csv` with the change. Run `python3 -m unittest` to check both exports. For local use, serve the web folder with `python3 -m http.server 9000 --bind 127.0.0.1 --directory web` and visit http://127.0.0.1:9000/. To update the hosted snapshot, publish the contents of web as the static site root.

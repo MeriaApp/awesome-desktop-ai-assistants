@@ -10,6 +10,12 @@ Scope: native desktop apps and installable web apps on macOS, Windows, and Linux
 
 **Legend:** 🍎 macOS · 🪟 Windows · 🐧 Linux · 🌐 Web · 📱 Mobile · 🔓 Open source · 🇪🇺 EU-hosted
 
+## Search online
+
+[Open the Desktop AI Directory](https://desktop-ai-directory.mihai82746.chatgpt.site) to search by task, filter by platform or open-source status and compare up to three tools. Matching results are grouped by name. Each result shows the first matching category listing.
+
+Download all listings as [CSV](web/catalog.csv) or [JSON](web/catalog.json). The files include cross-listings. The hosted directory is a snapshot updated on publication.
+
 ## Search offline
 
 Clone this repository and run these commands from its root with Python 3.10 or later. No packages or network access are needed after checkout.
@@ -92,7 +98,7 @@ Native desktop clients oriented around a conversational chat interface, typicall
 - **[Gemini Desktop](https://gemini.google.com)** 🍎 🪟 🌐 — Google's Gemini available as an installable web app with native shortcuts and OS-level summon.
 - **[Krea Chat](https://www.krea.ai)** 🌐 — Creative-tools workspace with a chat front-end for image, video, and edit workflows.
 - **[Mistral Le Chat](https://chat.mistral.ai)** 🇪🇺 🌐 📱 — Mistral's flagship chat experience, web-first with native mobile apps and an installable PWA on desktop.
-- **[Perplexity Desktop](https://www.perplexity.ai/desktop)** 🍎 🪟 — Search-grounded answer engine with a native desktop client and Comet browser.
+- **[Perplexity Desktop](https://www.perplexity.ai/download)** 🍎 🪟 — Search-grounded answer engine with a native desktop client and Comet browser.
 - **[Pi](https://pi.ai)** 🌐 📱 — Inflection AI's conversational assistant with installable web app for desktop and dedicated mobile clients.
 - **[Pieces for Developers](https://pieces.app)** 🍎 🪟 🐧 — Developer-focused desktop hub combining snippets, chat, and screenshot OCR with multiple LLM backends.
 
@@ -239,7 +245,7 @@ Vendors that emphasize local execution, European hosting, or strong data-residen
 - **[Jarvis](https://getjarvis.eu)** 🇪🇺 🍎 🪟 🐧 — EU-hosted floating assistant with GDPR-first defaults, encrypted token storage, and EU model routing.
 - **[Local AI Studio](https://localaistudio.com)** 🍎 🪟 🐧 — Desktop app for running and managing local model deployments with privacy guarantees.
 - **[Mistral Le Chat](https://chat.mistral.ai)** 🇪🇺 🌐 📱 — French chat product backed by Mistral's open-weight and proprietary models.
-- **[Proton Scribe](https://proton.me/mail/scribe)** 🇪🇺 🍎 🪟 🐧 🌐 — Swiss-hosted Proton writing assistant with zero-access encryption available across their privacy suite.
+- **[Lumo in Proton Mail (formerly Proton Scribe)](https://proton.me/support/lumo-in-mail-writing-assistant)** 🇪🇺 🍎 🪟 🐧 🌐 — Drafts and revises messages inside Proton Mail.
 
 ## Open source / self-hosted
 
@@ -294,7 +300,7 @@ Tools that act as a model-agnostic front-end, letting you bring your own keys to
 
 Mobile-only or mobile-first AI clients that sync with a desktop workflow but aren't themselves desktop apps. Included for completeness because most desktop users will pair one of these on their phone.
 
-- **[ChatGPT iOS / Android](https://openai.com/chatgpt/mobile/)** 📱 — Official OpenAI mobile clients with voice mode and camera input.
+- **[ChatGPT iOS / Android](https://chatgpt.com/download/)** 📱 — Official OpenAI mobile clients with voice mode and camera input.
 - **[Claude iOS / Android](https://claude.ai/download)** 📱 — Anthropic's official mobile clients with vision and Projects.
 - **[Perplexity iOS / Android](https://www.perplexity.ai)** 📱 — Mobile search-assistant app from Perplexity.
 - **[Pi mobile](https://pi.ai)** 📱 — Inflection's conversational mobile app emphasizing voice.
@@ -339,7 +345,7 @@ Cross-reference of common desktop workflows to representative tools. Many tools 
 
 **Customer support** — [Intercom Fin](https://www.intercom.com/fin), [Help Scout AI](https://www.helpscout.com), [Ada](https://www.ada.cx), [Plain](https://www.plain.com).
 
-**Research** — [Perplexity Desktop](https://www.perplexity.ai/desktop), [Elicit](https://elicit.com), [Consensus](https://consensus.app), [Scite](https://scite.ai), [Jarvis](https://getjarvis.eu) (with web connector), [Remio](https://remio.ai).
+**Research** — [Perplexity Desktop](https://www.perplexity.ai/download), [Elicit](https://elicit.com), [Consensus](https://consensus.app), [Scite](https://scite.ai), [Jarvis](https://getjarvis.eu) (with web connector), [Remio](https://remio.ai).
 
 **Writing** — [Lex](https://lex.page), [Typefully](https://typefully.com), [Jasper](https://www.jasper.ai), [DeepL Write](https://www.deepl.com/write), [Quill](https://quillbot.com), [Dottie](https://dottie.ai).
 
@@ -359,7 +365,7 @@ Cross-reference of common desktop workflows to representative tools. Many tools 
 
 **Commercial closed-source** — most products in this list, including [AtAt](https://atatapp.com/), [ChatGPT Desktop](https://openai.com/chatgpt/desktop/), [Claude Desktop](https://claude.ai/download), [Cursor](https://cursor.com), [Highlight AI](https://highlightai.com), [Jarvis](https://getjarvis.eu), [Raycast AI](https://raycast.com/ai), [Remio](https://remio.ai), [Superhuman](https://superhuman.com/ai), [Wispr Flow](https://wisprflow.ai), [Windsurf](https://windsurf.com), and others.
 
-**Free with paid tier** — most commercial entries offer a free tier of some sort, including [ChatGPT Desktop](https://openai.com/chatgpt/desktop/), [Claude Desktop](https://claude.ai/download), [Granola](https://granola.ai), [Cursor](https://cursor.com), [Codeium](https://codeium.com), [Continue.dev](https://continue.dev), [Mistral Le Chat](https://chat.mistral.ai), [Perplexity Desktop](https://www.perplexity.ai/desktop), and [Raycast AI](https://raycast.com/ai).
+**Free with paid tier** — most commercial entries offer a free tier of some sort, including [ChatGPT Desktop](https://openai.com/chatgpt/desktop/), [Claude Desktop](https://claude.ai/download), [Granola](https://granola.ai), [Cursor](https://cursor.com), [Codeium](https://codeium.com), [Continue.dev](https://continue.dev), [Mistral Le Chat](https://chat.mistral.ai), [Perplexity Desktop](https://www.perplexity.ai/download), and [Raycast AI](https://raycast.com/ai).
 
 ## Tools by platform
 

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Desktop AI Directory — Find an AI assistant</title>
+<meta name="description" content="Browse and compare desktop AI assistants by task, platform and open-source availability. Download the community catalog as JSON or CSV.">
+<link rel="stylesheet" href="style.css"><script defer src="app.js"></script>
+</head><body>
+<header><nav><a class="brand" href="./"><svg width="35" height="35" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#573bec"/><g stroke="white" fill="none" stroke-width="2.4" stroke-linejoin="round"><path d="M6 14 18 7 30 14 18 21Z" fill="#bcb5ff"/><path d="M6 19 18 26 30 19M6 24 18 31 30 24"/></g></svg>Desktop AI</a>
+<a class="gh" href="https://github.com/mihaiwillberich/awesome-desktop-ai-assistants">GitHub</a>
+<details><summary>Download data</summary><div><a href="catalog.csv" download>CSV spreadsheet</a><a href="catalog.json" download>JSON dataset</a></div></details></nav></header>
+<main>
+<section class="hero"><div><div class="eyebrow">Community directory</div>
+<h1>Find your AI assistant</h1>
+<p>Explore desktop tools for writing, coding, meetings and more.</p>
+<label class="search"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="q" type="search" placeholder="Search by tool, task or feature…" aria-label="Search tools"><kbd>/</kbd></label></div>
+<svg class="art" viewBox="0 0 380 240" fill="none" aria-hidden="true">
+<defs><pattern id="grid" width="17" height="17" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#b8afe9"/></pattern>
+<linearGradient id="t" x2="1" y2="1"><stop stop-color="#9582ff"/><stop offset="1" stop-color="#5030db"/></linearGradient></defs>
+<rect width="380" height="240" fill="url(#grid)"/>
+<g stroke="#281f53" stroke-width="2.5" stroke-linejoin="round">
+<g transform="translate(52 25) rotate(-9 115 80)"><rect x="4" y="6" width="220" height="145" rx="13" fill="#281f53"/><rect width="220" height="145" rx="13" fill="#b0a2ff"/><path d="M0 26H220"/><path stroke-width="6" stroke-linecap="round" d="M14 13h.1m11 0h.1m11 0h.1"/></g>
+<g transform="translate(110 49) rotate(7 109 76)"><rect x="5" y="6" width="212" height="148" rx="13" fill="#281f53"/><rect width="212" height="148" rx="13" fill="#fff"/><path d="M0 28H212"/><path stroke-width="6" stroke-linecap="round" d="M15 14h.1m11 0h.1m11 0h.1"/>
+<rect x="14" y="42" width="92" height="90" rx="10" fill="url(#t)"/><g stroke="white" stroke-width="5" stroke-linecap="round"><path d="M32 82v10m11-21v32m11-44v56m11-43v30m11-36v42m11-29v16"/></g>
+<g stroke-width="7" stroke-linecap="round"><path d="M123 58h67"/><path stroke="#cdc6ed" d="M123 76h52m-52 15h64"/></g><rect x="120" y="109" width="60" height="19" rx="9" fill="#bded93"/></g>
+<g transform="translate(29 126) rotate(-8)"><path d="M6 5H90V64H43L21 80V64H6Z" fill="#281f53"/><path d="M0 0H85V59H37L16 75V59H0Z" fill="#c7f5a1"/><path stroke-linecap="round" stroke-width="9" d="M23 30h.1m19 0h.1m19 0h.1"/></g>
+<path d="m292 161 55 24-23 5 12 23-12 6-12-24-15 17z" fill="#ffb987"/></g></svg></section>
+<div class="filters"><div id="platform" role="group" aria-label="Platform"></div><select id="category" aria-label="Category"><option value="">All categories</option></select><label class="check"><input type="checkbox" id="oss"> Open source</label></div>
+<div class="count"><h2 id="count" aria-live="polite">Loading tools…</h2><button id="clear" hidden>Clear filters</button><select id="sort" aria-label="Sort"><option value="az">Name A–Z</option><option value="za">Name Z–A</option></select></div>
+<div id="cards"></div><footer><p>Each name appears once. Tags reflect community submissions and can vary by category. Check current availability with each provider.</p><a href="https://github.com/mihaiwillberich/awesome-desktop-ai-assistants/blob/main/CONTRIBUTING.md">Suggest a tool or correction</a></footer>
+</main><aside hidden><span id="selected"></span><button id="compare">Compare</button><button id="reset">Clear</button></aside>
+<dialog><button id="close">Close</button><h2>Compare tools</h2><div id="comparison"></div></dialog>
+</body></html>
