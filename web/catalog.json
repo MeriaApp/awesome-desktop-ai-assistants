@@ -433,6 +433,16 @@
     ]
   },
   {
+    "name": "Halopen",
+    "category": "Voice-first assistants",
+    "url": "https://halopen.com/",
+    "description": "Transcribes speech while a key is held and inserts the text at the cursor on release.",
+    "tags": [
+      "macos",
+      "windows"
+    ]
+  },
+  {
     "name": "Krisp",
     "category": "Voice-first assistants",
     "url": "https://krisp.ai",

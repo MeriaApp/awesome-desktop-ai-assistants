@@ -135,6 +135,7 @@ Tools that take voice as their primary input modality, ranging from dictation ov
 - **[DictaFlow](https://dictaflow.io)** 🍎 🪟 — Hold-to-talk dictation with custom vocabulary and typing output for Citrix/RDP.
 - **[Fireflies.ai](https://fireflies.ai)** 🌐 📱 — Meeting transcription and summarization with a desktop helper for live capture across Zoom, Meet, and Teams.
 - **[Granola](https://granola.ai)** 🍎 🪟 — AI meeting notes that listen alongside any video call and produce structured summaries.
+- **[Halopen](https://halopen.com/)** 🍎 🪟 — Transcribes speech while a key is held and inserts the text at the cursor on release.
 - **[Krisp](https://krisp.ai)** 🍎 🪟 — Noise cancellation plus AI meeting transcription and note generation in a single desktop agent.
 - **[MacWhisper](https://goodsnooze.gumroad.com/l/macwhisper)** 🍎 — Mac-native Whisper wrapper with batch transcription, podcast workflow, and AI summaries.
 - **[Otter.ai](https://otter.ai)** 🍎 🌐 📱 — Long-running meeting transcription product with a desktop assistant for real-time capture and chat over transcripts.

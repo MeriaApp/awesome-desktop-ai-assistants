@@ -42,6 +42,7 @@ Aiko,Voice-first assistants,https://sindresorhus.com/aiko,Local Whisper transcri
 DictaFlow,Voice-first assistants,https://dictaflow.io,Hold-to-talk dictation with custom vocabulary and typing output for Citrix/RDP.,macos|windows
 Fireflies.ai,Voice-first assistants,https://fireflies.ai,"Meeting transcription and summarization with a desktop helper for live capture across Zoom, Meet, and Teams.",web|mobile
 Granola,Voice-first assistants,https://granola.ai,AI meeting notes that listen alongside any video call and produce structured summaries.,macos|windows
+Halopen,Voice-first assistants,https://halopen.com/,Transcribes speech while a key is held and inserts the text at the cursor on release.,macos|windows
 Krisp,Voice-first assistants,https://krisp.ai,Noise cancellation plus AI meeting transcription and note generation in a single desktop agent.,macos|windows
 MacWhisper,Voice-first assistants,https://goodsnooze.gumroad.com/l/macwhisper,"Mac-native Whisper wrapper with batch transcription, podcast workflow, and AI summaries.",macos
 Otter.ai,Voice-first assistants,https://otter.ai,Long-running meeting transcription product with a desktop assistant for real-time capture and chat over transcripts.,macos|web|mobile
